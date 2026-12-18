@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote fetch="https://git.codelinaro.org/clo/le" name="clo-le"/>
+    <default remote="clo-le" revision="dummy_revision" sync-c="true" sync-tags="false"/>
+    <project remote="clo-le" name="display/libgbm" path="src/display/libgbm" revision="334bf6457a4f544baffd3bf590283b4dbef3d712" upstream="refs/heads/display.lnx.8.7.r4-rel"/>
+    <project remote="clo-le" name="meta-qti-display" path="src/display/meta-qti-display" revision="be4acd718fe3447e916feba9b74829120db9841f" upstream="refs/heads/display.lnx.8.7.r4-rel"/>
+    <project remote="clo-le" name="platform/hardware/qcom/display" path="src/display/hardware/qcom/display" revision="b54b50150adcf3c964d0c333cd590b059730d5f8" upstream="refs/heads/display.lnx.8.7.r4-rel">
+        <linkfile dest="src/display/vendor/qcom/defs/product-defs/vendor/display-product.mk" src="config/display-product.mk"/>
+        <linkfile dest="src/display/vendor/qcom/defs/board-defs/vendor/display-board.mk" src="config/display-board.mk"/>
+    </project>
+    <project remote="clo-le" name="platform/vendor/opensource/display-drivers" path="src/display/vendor/qcom/opensource/display-drivers" revision="29e61132a571528ad98e66a7deea81e573f5317d" upstream="refs/heads/display-kernel.lnx.1.0.r8-rel"/>
+    <project remote="clo-le" name="platform/vendor/opensource/display/libdrm" path="src/display/libdrm" revision="0190f49a139e7069d7cad6a6890832831da1aa8b" upstream="refs/heads/display.lnx.8.7.r4-rel"/>
+    <project remote="clo-le" name="platform/vendor/qcom-opensource/display-commonsys-intf" path="src/display/vendor/qcom/opensource/commonsys-intf/display" revision="cb9bb33dc2a05d5281e68e96476632e1b93c0a91" upstream="refs/heads/display-sysintf.lnx.12.0.r43-rel"/>
+    <project remote="clo-le" name="wayland/weston" path="src/display/weston" revision="2748f3eb4cc69c3530d9d00b52b45459c5c78cf6" upstream="refs/heads/display.lnx.8.7.r4-rel"/>
+</manifest>
